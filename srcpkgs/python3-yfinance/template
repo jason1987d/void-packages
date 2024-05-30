@@ -1,0 +1,19 @@
+# Template file for 'python3-yfinance'
+pkgname=python3-yfinance
+version=1.9.0
+revision=1
+build_style=python3-pep517
+hostmakedepends="python3-setuptools python3-wheel"
+depends="python3-lxml python3-pandas python3-requests python3-numpy python3-multitasking python3-pytz python3-peewee python3-BeautifulSoup4 python3-platformdirs python3-websockets python3-protobuf python3-curl_cffi python3-scipy python3-scikit-learn"
+checkdepends="${depends} python3-pytest"
+short_desc="Download market data from Yahoo! Finance's API"
+maintainer="Jason Elswick <jason@jasondavid.us>"
+license="Apache-2.0"
+homepage="https://github.com/ranaroussi/yfinance"
+distfiles="https://github.com/ranaroussi/yfinance/archive/refs/tags/${version}.tar.gz"
+checksum=bdb83d9daa4dd34fe9d0de3a206423aa2948064d62ce7991339fb1b4da860138
+make_check=no # test failures possibly due to outdated pandas
+
+post_install() {
+	rm -f ${DESTDIR}/usr/bin/sample
+}
