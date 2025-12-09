@@ -1,0 +1,13 @@
+# Template file for 'urlinsane'
+pkgname=urlinsane
+version=0.9.0
+revision=1
+build_style=go
+go_import_path="github.com/rangertaha/urlinsane"
+go_package="${go_import_path}/cmd/urlinsane"
+short_desc="Typosquatting for OSINT designed to operate on multilingual domains"
+maintainer="Jason Elswick <jason@jasondavid.us>"
+license="GPL-3.0-or-later"
+homepage="https://rangertaha.github.io/urlinsane/"
+distfiles="https://github.com/rangertaha/urlinsane/archive/refs/tags/v${version}.tar.gz"
+checksum=605faf4bdbe130908c8c5899116a69260bcec62f26b51c6fed3e73bf5c8ba859
