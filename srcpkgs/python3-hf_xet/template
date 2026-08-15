@@ -1,0 +1,16 @@
+# Template file for 'python3-hf_xet'
+pkgname=python3-hf_xet
+version=1.8.2
+revision=1
+build_style=python3-pep517
+build_wrksrc=hf_xet
+build_helper=rust
+hostmakedepends="python3-setuptools python3-wheel maturin cargo pkg-config"
+makedepends="openssl-devel"
+checkdepends="python3-pytest"
+short_desc="Xet client tech, used in huggingface_hub"
+maintainer="Jason Elswick <jason@jasondavid.us>"
+license="Apache-2.0"
+homepage="https://github.com/huggingface/xet-core"
+distfiles="https://github.com/huggingface/xet-core/archive/refs/tags/v${version}.tar.gz"
+checksum=5d1218d730f0b09007eb8472a81cb392cb587cab5b4a8abb93e7fb71c05bfe35
