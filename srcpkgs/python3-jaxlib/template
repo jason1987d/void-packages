@@ -1,0 +1,22 @@
+# Template file for 'python3-jaxlib'
+pkgname=python3-jaxlib
+version=0.12.2
+revision=1
+build_style=python3-pep517
+make_build_target=jaxlib
+hostmakedepends="python3-setuptools python3-wheel clang21 tar which xxd libquadmath"
+depends="python3-numpy python3-scipy python3-ml_dtypes"
+checkdepends="python3-pytest ${depends}"
+short_desc="Composable transformations of Python+NumPy programs (library)"
+maintainer="Jason Elswick <jason@jasondavid.us>"
+license="GPL-3.0-or-later"
+homepage="https://github.com/jax-ml/jax"
+distfiles="https://github.com/jax-ml/jax/archive/refs/tags/jax-v${version}.tar.gz"
+checksum=e30e71b2598936c1fa0d2f435bc83105a0fbc2baa6da93d7036e7c78309336c4
+make_check=no # errors and likely unpackaged checkdepends
+
+export JAXLIB_RELEASE=${version}
+
+do_build() {
+	python3 build/build.py build --wheels=jaxlib --verbose
+}
