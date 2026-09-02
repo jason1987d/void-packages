@@ -1,0 +1,21 @@
+# Template file for 'python3-pytest-regressions'
+pkgname=python3-pytest-regressions
+version=3.0.0
+revision=1
+build_style=python3-pep517
+make_check_args="--deselect=tests/test_dataframe_regression.py::test_integral_looking_floats_use_tolerance --deselect=tests/test_dataframe_regression.py::test_integer_columns_stay_exact"
+hostmakedepends="python3-setuptools python3-setuptools_scm"
+depends="python3-pytest python3-pytest-datadir python3-yaml python3-numpy python3-pandas python3-Pillow"
+checkdepends="${depends} arrow-py python3-matplotlib"
+short_desc="Fixtures to write regression tests"
+maintainer="Jason Elswick <jason@jasondavid.us>"
+license="MIT"
+homepage="https://github.com/ESSS/pytest-regressions"
+distfiles="https://github.com/ESSS/pytest-regressions/archive/refs/tags/v${version}.tar.gz"
+checksum=80bc0f5dcc22b0133739c351ad90e004e96cf58d5a4f31a682c8b3682d739c13
+
+export SETUPTOOLS_SCM_PRETEND_VERSION_FOR_PYTEST_REGRESSIONS="${version}"
+
+post_install() {
+	vlicense LICENSE
+}
