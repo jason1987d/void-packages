@@ -4725,3 +4725,5 @@ libthrift.so.0.25.0 thrift-0.25.0_1
 libthriftz.so.0.25.0 thrift-0.25.0_1
 libboost_process.so.1.92.0 libboost_process-1.92.0_1
 libgtest.so.1.17.0 gtest-1.17.0_1
+libtorch.so python3-torch-2.14.1_1
+libtorch_cpu.so python3-torch-2.14.1_1
