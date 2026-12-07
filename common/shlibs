@@ -4713,3 +4713,4 @@ libf3d.so.4 f3d-4.0.0_1
 libkissfft-float.so.131 kissfft-131.2.0_1
 libs2n.so.1 s2n-tls-1.7.15_1
 libaws-c-common.so.1.0 aws-c-common-1.0.7_1
+libaws-c-cal.so.1.0 aws-c-cal-1.0.0_1
