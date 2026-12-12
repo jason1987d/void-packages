@@ -1,0 +1,17 @@
+# Template file for 'huggingface_kernels'
+pkgname=huggingface_kernels
+version=0.19.3
+revision=1
+build_style=python3-pep517
+build_wrksrc=kernels
+build_helper=rust
+hostmakedepends="maturin cargo"
+depends="huggingface_hub python3-packaging python3-yaml python3-tomlkit"
+checkdepends="python3-pytest ${depends} python3-torch python3-httpx"
+short_desc="Build compute kernels and load them from the Huggingface Hub"
+maintainer="Jason Elswick <jason@jasondavid.us>"
+license="Apache-2.0"
+homepage="https://github.com/huggingface/kernels"
+distfiles="https://github.com/huggingface/kernels/archive/refs/tags/v${version}.tar.gz"
+checksum=e5571de52714b0257040f3708d1a26a9889166e28fd93a2fba19e327727c3fb3
+make_check=no # unpackaged dependency python3-sigstore
